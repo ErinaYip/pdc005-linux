@@ -1,0 +1,4 @@
+# PDC005 可编程诱骗线访问权限
+# 安装：copy 到 /etc/udev/rules.d/99-pdc005.rules
+# sudo udevadm control --reload-rules && sudo udevadm trigger
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0716", ATTRS{idProduct}=="5105", MODE="0666"
