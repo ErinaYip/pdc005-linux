@@ -130,14 +130,6 @@ sudo python3 pdc005.py info
 
 > 注意：超过 5 A 属于非标准 PD 扩展档位，仅在充电器和数据线 E-Mark 都匹配时才能正常工作。
 
-## 测试
-
-使用安卓项目的 `vectors.json` 校验帧、配置编码、PDO 解析、覆盖判断和表单规范化：
-
-```bash
-python3 test_protocol.py
-```
-
 ## 文件
 
 - `pdc005.py`：主程序（协议实现 + hidraw 传输 + 命令行）
